@@ -2,6 +2,7 @@
 <html lang="uk">
   <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>ThuggerFilm</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
@@ -9,13 +10,20 @@
     <header>
       <a href="index.html" class="logo">ThuggerFilm</a>
       <nav>
-        <a href="login.html">Вхід</a>
-        <a href="register.html">Реєстрація</a>
+        <a href="login.html" id="login-link">Вхід</a>
+        <a href="register.html" id="register-link">Реєстрація</a>
+        <button id="logout" type="button">Вийти</button>
       </nav>
     </header>
-    <main>
-      <h1>Афіша</h1>
+    <section class="hero">
+      <div class="hero-number" aria-hidden="true">52</div>
+      <h1>Кіно, яке хочеться дивитись</h1>
+      <p>Онлайн-бронювання квитків у кінотеатр</p>
       <p id="welcome">Ви не увійшли.</p>
+    </section>
+    <main>
+      <h2 class="section-title">Зараз у прокаті</h2>
+      <div id="movies"></div>
     </main>
     <footer>© 2026 ThuggerFilm</footer>
     <script src="js/api.js"></script>
