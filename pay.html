@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Оплата — ThuggerFilm</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">ThuggerFilm</a>
+      <nav>
+        <a href="my-tickets.html" id="tickets-link">Мої квитки</a>
+        <button id="logout" type="button">Вийти</button>
+      </nav>
+    </header>
+    <main>
+      <h1 class="page-title">Оплата квитка</h1>
+      <p id="pay-title"></p>
+      <p id="pay-info"></p>
+      <p id="message"></p>
+      <form id="pay-form">
+        <input id="card-number" type="text" inputmode="numeric" maxlength="19" placeholder="Номер картки" required>
+        <input id="expiry-month" type="number" min="1" max="12" placeholder="Місяць (1-12)" required>
+        <input id="expiry-year" type="number" min="2000" placeholder="Рік (наприклад 2030)" required>
+        <button id="pay-button" type="submit">Оплатити</button>
+      </form>
+    </main>
+    <footer>© 2026 ThuggerFilm</footer>
+    <script src="js/api.js"></script>
+    <script src="js/pay.js"></script>
+  </body>
+</html>
