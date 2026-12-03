@@ -4,9 +4,11 @@ const logoutButton = document.getElementById("logout");
 const loginLink = document.getElementById("login-link");
 const registerLink = document.getElementById("register-link");
 const ticketsLink = document.getElementById("tickets-link");
+const verifyLink = document.getElementById("verify-link");
 
 logoutButton.style.display = "none";
 ticketsLink.style.display = "none";
+verifyLink.style.display = "none";
 
 function clearTokens() {
   localStorage.removeItem("access");
@@ -61,6 +63,9 @@ if (localStorage.getItem("access")) {
     .then(function (user) {
       welcome.textContent = "Привіт, " + user.username + "!";
       showLoggedIn();
+      if (user.is_staff) {
+        verifyLink.style.display = "";
+      }
     })
     .catch(clearTokens)
     .finally(loadMovies);

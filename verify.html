@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Перевірка квитка — ThuggerFilm</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">ThuggerFilm</a>
+      <nav>
+        <a href="verify.html" id="verify-link">Перевірка квитка</a>
+        <button id="logout" type="button">Вийти</button>
+      </nav>
+    </header>
+    <main>
+      <h1 class="page-title">Перевірка квитка</h1>
+      <form id="verify-form">
+        <input name="ticket_code" placeholder="Код квитка" required>
+        <button type="submit">Перевірити</button>
+      </form>
+      <p id="result"></p>
+    </main>
+    <footer>© 2026 ThuggerFilm</footer>
+    <script src="js/api.js"></script>
+    <script src="js/verify.js"></script>
+  </body>
+</html>
