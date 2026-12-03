@@ -340,3 +340,15 @@ footer {
   background: #e50914;
   color: #fff;
 }
+
+.result-ok {
+  color: #3ecf6e;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.result-error {
+  color: #e50914;
+  font-size: 18px;
+  font-weight: 600;
+}

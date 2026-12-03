@@ -14,10 +14,17 @@ async function apiRequest(path, method = "GET", body = null) {
   }
 
   const response = await fetch(API_URL + path, options);
-  const data = await response.json();
+  let data;
+  try {
+    data = await response.json();
+  } catch (parseError) {
+    data = { detail: "Некоректна відповідь сервера" };
+  }
 
   if (!response.ok) {
-    throw new Error(JSON.stringify(data));
+    const error = new Error(JSON.stringify(data));
+    error.status = response.status;
+    throw error;
   }
   return data;
 }
