@@ -242,3 +242,101 @@ footer {
     opacity: 0.35;
   }
 }
+.page-title {
+  margin: 0 0 20px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+#message {
+  color: #e50914;
+  font-size: 14px;
+}
+
+#tickets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.ticket-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  background: #121212;
+}
+
+.ticket-card h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.ticket-card p {
+  margin: 0;
+  color: #b8b8b8;
+  font-size: 14px;
+}
+
+.ticket-status {
+  font-weight: 600;
+}
+
+.ticket-status.paid {
+  color: #3ecf6e;
+}
+
+.ticket-status.used {
+  color: #8a8a8a;
+}
+
+.ticket-status.unpaid {
+  color: #e50914;
+}
+
+.ticket-qr {
+  align-self: flex-start;
+  padding: 10px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ticket-code {
+  font-size: 11px;
+  word-break: break-all;
+}
+
+.button-link,
+.cancel-button {
+  align-self: flex-start;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 32px;
+  background: #e50914;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.button-link:hover,
+.cancel-button:hover {
+  background: #b20710;
+}
+
+.cancel-button {
+  background: transparent;
+  border: 1px solid #e50914;
+  color: #e50914;
+}
+
+.cancel-button:hover {
+  background: #e50914;
+  color: #fff;
+}

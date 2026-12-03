@@ -3,8 +3,10 @@ const moviesBox = document.getElementById("movies");
 const logoutButton = document.getElementById("logout");
 const loginLink = document.getElementById("login-link");
 const registerLink = document.getElementById("register-link");
+const ticketsLink = document.getElementById("tickets-link");
 
 logoutButton.style.display = "none";
+ticketsLink.style.display = "none";
 
 function clearTokens() {
   localStorage.removeItem("access");
@@ -13,6 +15,7 @@ function clearTokens() {
 
 function showLoggedIn() {
   logoutButton.style.display = "";
+  ticketsLink.style.display = "";
   loginLink.style.display = "none";
   registerLink.style.display = "none";
 }
