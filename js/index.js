@@ -40,7 +40,13 @@ function renderMovies(movies) {
     info.textContent = movie.duration + " хв, " + movie.release_date;
     const description = document.createElement("p");
     description.textContent = movie.description;
-    card.append(poster, title, info, description);
+    const buy = document.createElement("a");
+    buy.className = "button-link";
+    buy.textContent = "Купити квиток";
+    buy.href = "sessions.html?movie=" + movie.id;
+    buy.style.display = "inline-block";
+    buy.style.marginTop = "10px";
+    card.append(poster, title, info, buy, description);
     moviesBox.appendChild(card);
   });
 }
