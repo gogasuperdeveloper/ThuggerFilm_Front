@@ -353,6 +353,7 @@ footer {
   font-weight: 600;
 }
 
+<<<<<<< HEAD
 #sessions {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -379,4 +380,28 @@ footer {
   margin: 0;
   color: #b8b8b8;
   font-size: 14px;
+=======
+
+.map-section {
+  width: 100%;
+  margin-top: 48px;
 }
+
+.map-block {
+  display: block;
+  width: 100%;
+  margin-top: 48px;
+}
+
+.map-title {
+  padding: 0 24px;
+  margin-bottom: 16px;
+}
+
+.map-frame {
+  display: block;
+  width: 100%;
+  height: 420px;
+  border: 0;
+}
+
