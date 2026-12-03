@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вибір місць — ThuggerFilm</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/seats.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">ThuggerFilm</a>
+      <nav>
+        <a href="my-tickets.html" id="tickets-link">Мої квитки</a>
+        <button id="logout" type="button">Вийти</button>
+      </nav>
+    </header>
+    <main>
+      <h1 class="page-title" id="movie-title">Вибір місць</h1>
+      <p id="session-info"></p>
+      <p id="message"></p>
+      <div class="screen">Екран</div>
+      <div id="seats"></div>
+      <p id="selected-info">Оберіть місце</p>
+      <button id="book-button" class="book-button" type="button" disabled>Забронювати</button>
+    </main>
+    <footer>© 2026 ThuggerFilm</footer>
+    <script src="js/api.js"></script>
+    <script src="js/seats.js"></script>
+  </body>
+</html>
